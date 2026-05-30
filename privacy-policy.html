@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — OM Alarm</title>
+    <meta name="description" content="Read the official Privacy Policy for OM Alarm. Learn how we guarantee 100% offline privacy, zero user data collection, and local-only permission usage.">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 24px 0;
+            font-size: 14px;
+            background: rgba(0,0,0,0.2);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+        th, td {
+            border: 1px solid var(--card-border);
+            padding: 14px;
+            text-align: left;
+        }
+        th {
+            background-color: rgba(255, 153, 51, 0.05);
+            color: var(--primary);
+            font-weight: bold;
+        }
+        tr:nth-child(even) {
+            background-color: rgba(255,255,255,0.01);
+        }
+        .highlight-box {
+            background: rgba(255, 153, 51, 0.03);
+            border-left: 4px solid var(--primary);
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🔱</span> OM <span>ALARM</span>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="blog.html">Vedic Blog</a></li>
+                    <li><a href="privacy-policy.html" class="active">Privacy Policy</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <a href="index.html#download" class="cta-btn">Download APK</a>
+        </div>
+    </header>
+
+    <!-- Inner Header -->
+    <div class="inner-header">
+        <h1>🔱 Privacy Policy</h1>
+        <p style="color: var(--primary); font-weight: 600; letter-spacing: 0.5px;">Last Updated: 30 May 2026</p>
+    </div>
+
+    <!-- Inner Content -->
+    <div class="inner-content">
+        <div class="legal-box">
+            
+            <div class="highlight-box">
+                <h3 style="color: var(--text-title); margin-bottom: 8px;">🛡️ 100% Offline-First Safety (Zero Data Collection)</h3>
+                <p style="margin-bottom: 0; font-size: 14px;">OM Alarm is built from the ground up to operate completely offline. The application does not require or declare the <code>INTERNET</code> permission, meaning it cannot transmit, collect, or share any user data. Your privacy is mathematically guaranteed in code.</p>
+            </div>
+
+            <h2>1. Architecture & Zero Data Collection</h2>
+            <p>We respect your privacy and are committed to protecting it. Because OM Alarm has no networking capabilities:</p>
+            <ul>
+                <li><strong>No Network Transmissions:</strong> The App does not connect to the internet, contains zero trackers, zero analytic SDKs, and zero third-party advertising modules.</li>
+                <li><strong>No Personal Data Collected:</strong> We do not collect, store, share, or transmit any Personally Identifiable Information (PII) such as names, email addresses, phone numbers, GPS coordinates, or device identifiers.</li>
+                <li><strong>Zero Third-Party Sharing:</strong> Since we collect exactly zero data, we share exactly zero data with third parties.</li>
+            </ul>
+
+            <h2>2. Android System Permissions & How They Are Used</h2>
+            <p>To deliver precise alarm, timer, and widget functionality, the App requests specific system permissions. All operations are performed strictly locally on-device:</p>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Permission</th>
+                        <th>Technical Requirement</th>
+                        <th>Local Justification</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>SCHEDULE_EXACT_ALARM</strong></td>
+                        <td>Alarm Scheduling</td>
+                        <td>Required to schedule exact devotional alarms precisely at the user-specified times.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>USE_EXACT_ALARM</strong></td>
+                        <td>Android 13+ Alarms</td>
+                        <td>Required on newer Android versions to guarantee exact alarm execution.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>RECEIVE_BOOT_COMPLETED</strong></td>
+                        <td>Restore After Reboot</td>
+                        <td>Restores your scheduled alarms and widget cycles when you restart your phone.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>WAKE_LOCK</strong></td>
+                        <td>CPU Temporary Wakeup</td>
+                        <td>Temporarily wakes up the device CPU when an alarm triggers to show the dismiss screen.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>DISABLE_KEYGUARD</strong></td>
+                        <td>Lock Screen Overlay</td>
+                        <td>Allows displaying the beautiful alarm screen over your secure lock screen for easy snooze or dismissal.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>FOREGROUND_SERVICE</strong></td>
+                        <td>Background Execution</td>
+                        <td>Ensures active timers and alarm ringing tasks are not terminated by aggressive background service limits.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>POST_NOTIFICATIONS</strong></td>
+                        <td>System Notification Drawer</td>
+                        <td>Required on Android 13+ to display the active timer countdown and alarm notification trays.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>USE_FULL_SCREEN_INTENT</strong></td>
+                        <td>Lock Screen Overlay (Android 14+)</td>
+                        <td>Required to render the high-priority full-screen alarm overlay on top of locked activities.</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h2>3. Local Storage and Data Retention</h2>
+            <p>The App stores only minimal, non-sensitive configuration settings required for daily operations. This data is stored strictly in secure local directories:</p>
+            <ul>
+                <li><strong>SharedPreferences:</strong> Stores user preferences, active deity visual themes, selected language, and active countdown timer status.</li>
+                <li><strong>Room SQLite Database:</strong> Stores alarm hours, minutes, repetition days, volumes, and custom labels securely on-device.</li>
+                <li><strong>Custom Ringtones Folder:</strong> Any custom devotional audio files you upload using the "Import" utility are copied to <code>context.filesDir/ringtones</code>, which resides in the App's secure internal storage and is not accessible to other apps.</li>
+            </ul>
+            <p>All stored data can be permanently removed by uninstalling the App or clearing its storage in <strong>Settings ➜ Apps ➜ OM Alarm ➜ Storage ➜ Clear Data</strong>.</p>
+
+            <h2>4. Children's Privacy (COPPA Compliance)</h2>
+            <p>Because OM Alarm does not collect any personal data, we are fully compliant with the Children's Online Privacy Protection Act (COPPA). The App is completely safe for children of all ages.</p>
+
+            <h2>5. Changes to This Privacy Policy</h2>
+            <p>We may update our Privacy Policy from time to time. Since the App is fully offline, we will notify users of any updates by updating this policy page inside new App updates. We encourage you to review this policy periodically.</p>
+
+            <h2>6. Contact & Support</h2>
+            <p>If you have any questions or feedback regarding this Privacy Policy, please contact the developer at:</p>
+            <p style="color: var(--primary); font-weight: bold; margin-bottom: 0;">Email: support@vcapps.com</p>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p class="logo"><span class="logo-icon">🔱</span> OM <span>ALARM</span></p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="blog.html">Vedic Blog</a>
+                <a href="privacy-policy.html">Privacy Policy</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <p class="copyright">&copy; 2026 VC Apps. All rights reserved. OM Alarm is a 100% offline-first application.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
